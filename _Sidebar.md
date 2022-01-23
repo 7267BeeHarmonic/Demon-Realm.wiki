@@ -5,12 +5,12 @@
 * [Mountains](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Mountain-Biomes)
 * [Ocean](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Ocean-Biomes)
 # Blocks
-[Spiral Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Spiral-Wood)
-[Palistrum Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Palistrum-Wood)
-[Sawtooth Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Sawtooth-Wood)
-[Fiber Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Fiber-Wood)
-[Wisteria Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Wisteria-Wood)
-[Boiled Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Boiled-Wood)
+* [Spiral Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Spiral-Wood)
+* [Palistrum Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Palistrum-Wood)
+* [Sawtooth Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Sawtooth-Wood)
+* [Fiber Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Fiber-Wood)
+* [Wisteria Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Wisteria-Wood)
+* [Boiled Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Boiled-Wood)
 # Flowers
 * [Sleeping Nettle](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Sleeping-Nettle)
 * [Columbine Flower](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Columbine-Flower)
