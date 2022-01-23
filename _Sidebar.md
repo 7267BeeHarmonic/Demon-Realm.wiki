@@ -5,6 +5,7 @@
 * [Mountains](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Mountain-Biomes)
 * [Ocean](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Ocean-Biomes)
 # Blocks
+* [Boiled Stone](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Boiled-Stone)
 * [Spiral Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Spiral-Wood)
 * [Palistrum Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Palistrum-Wood)
 * [Sawtooth Wood](https://github.com/7267BeeHarmonic/Demon-Realm/wiki/Sawtooth-Wood)
